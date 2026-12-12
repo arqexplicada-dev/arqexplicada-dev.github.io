@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · ARQExp</title>
+<meta name="description" content="Política de privacidad del sitio de ARQExp y de la herramienta ARQExp Local, que usa los Servicios de API de YouTube con permisos de solo lectura.">
+<meta name="theme-color" content="#0E0F11">
+<link rel="icon" type="image/svg+xml" href="icono.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="barra">
+  <a class="marca" href="./" aria-label="ARQExp, inicio"><svg class="logo" viewBox="0 0 372 104" role="img" aria-label="ARQExp"><defs><clipPath id="ls1"><rect width="372" height="47"/></clipPath><clipPath id="li1"><rect y="47" width="372" height="60"/></clipPath></defs><g font-family="Jost, sans-serif" font-weight="600" font-size="100"><text x="2" y="80" textLength="364" lengthAdjust="spacingAndGlyphs" fill="#F4F1EA" clip-path="url(#ls1)">ARQExp</text><text x="2" y="80" textLength="364" lengthAdjust="spacingAndGlyphs" fill="none" stroke="#F4F1EA" stroke-width="2.2" clip-path="url(#li1)">ARQExp</text></g><rect x="0" y="43" width="372" height="7" fill="#A597C9"/></svg></a>
+  <nav>
+    <a href="./#arqexp">La marca</a>
+    <a href="./#arqexp-local">ARQExp Local</a>
+    <a href="privacidad.html" aria-current="page">Privacidad</a>
+  </nav>
+</header>
+
+<main>
+<article class="legal">
+  <p class="rotulo">Documento</p>
+  <h1>Política de privacidad</h1>
+  <p class="fecha">Vigente desde el 11 de diciembre de 2026</p>
+
+  <p>Esta política explica cómo ARQExp, proyecto de divulgación arquitectónica, trata la información en dos ámbitos: <strong>la herramienta ARQExp Local</strong> y <strong>este sitio web</strong>.</p>
+
+  <h2>1. Qué es ARQExp Local</h2>
+  <p>ARQExp Local es una herramienta de escritorio de uso interno. Solo la utiliza el equipo de ARQExp, y únicamente con la cuenta de YouTube del propio canal ARQExp. No es un servicio abierto al público: no acepta usuarios externos ni solicita acceso a cuentas de terceros.</p>
+  <p>ARQExp Local utiliza los <strong>Servicios de API de YouTube</strong>. Al usarla se aplican las <a href="https://www.youtube.com/t/terms" rel="noopener">Condiciones de servicio de YouTube</a> y la <a href="https://policies.google.com/privacy" rel="noopener">Política de privacidad de Google</a>.</p>
+
+  <h2>2. Permisos que solicita</h2>
+  <p>La herramienta se autoriza mediante OAuth 2.0 de Google y solicita únicamente permisos de lectura:</p>
+  <table>
+    <tr><th>Permiso</th><th>Para qué se usa</th></tr>
+    <tr><td><code>youtube.readonly</code></td><td>Leer los datos del canal ARQExp y de sus videos: título, fecha, duración, privacidad, vistas, me gusta y comentarios contados.</td></tr>
+    <tr><td><code>yt-analytics.readonly</code></td><td>Consultar informes de YouTube Analytics y de la API de informes de YouTube del canal ARQExp: vistas, tiempo de visualización, retención, fuentes de tráfico, dispositivos, impresiones, porcentaje de clics y datos demográficos agregados.</td></tr>
+  </table>
+  <p>ARQExp Local <strong>no puede publicar, editar ni eliminar</strong> videos, comentarios ni ninguna otra información de YouTube.</p>
+
+  <h2>3. Qué datos trata</h2>
+  <ul>
+    <li><strong>Datos del canal ARQExp:</strong> metadatos y estadísticas de sus propios videos.</li>
+    <li><strong>Estadísticas agregadas de la audiencia:</strong> por ejemplo, el porcentaje de espectadores por país, grupo de edad o dispositivo. YouTube entrega estos datos de forma agregada y anónima. ARQExp Local no recibe ni guarda nombres, correos ni ningún otro dato que identifique a los espectadores.</li>
+    <li><strong>Estadísticas públicas de otros canales de referencia:</strong> número de suscriptores, vistas y videos, para comparar resultados. Se conservan un máximo de 30 días, conforme a las <a href="https://developers.google.com/youtube/terms/developer-policies" rel="noopener">Políticas para desarrolladores de los Servicios de API de YouTube</a>.</li>
+  </ul>
+
+  <h2>4. Dónde se almacenan</h2>
+  <ul>
+    <li>Todos los informes se guardan <strong>localmente</strong>, en archivos JSON y CSV del equipo de cómputo de ARQExp. No hay servidores propios ni bases de datos en la nube.</li>
+    <li>Las <strong>credenciales del cliente OAuth y el token de acceso</strong> se guardan en una carpeta del perfil del usuario de Windows, fuera de las carpetas del proyecto. Sus permisos del sistema impiden que otros usuarios del equipo los lean.</li>
+    <li>Las credenciales y los tokens no se publican, no se incluyen en informes y no se envían a ningún servicio distinto de Google.</li>
+  </ul>
+
+  <h2>5. Uso de la información</h2>
+  <p>La información se usa exclusivamente para analizar el rendimiento del canal ARQExp y mejorar sus contenidos: elegir temas, ajustar horarios, mejorar ganchos, títulos y portadas, y medir el progreso del canal.</p>
+  <p>Los informes agregados (nunca las credenciales ni los tokens) pueden analizarse con un asistente de inteligencia artificial, Claude de Anthropic, que opera la herramienta en la computadora de ARQExp. Ese análisis sirve solo para elaborar recomendaciones para el propio canal.</p>
+  <p>ARQExp <strong>no vende</strong> esta información, <strong>no la comparte con anunciantes</strong>, no la usa con fines publicitarios y no la transfiere a terceros. Las únicas excepciones son el procesamiento descrito en esta sección y los casos en que lo exija la ley.</p>
+
+  <h2>6. Conservación y eliminación</h2>
+  <ul>
+    <li>Los informes del propio canal se conservan mientras sean útiles para el análisis histórico y pueden borrarse en cualquier momento eliminando sus archivos.</li>
+    <li>Los datos de canales ajenos se eliminan automáticamente a los 30 días.</li>
+    <li>Además del borrado local, el acceso de ARQExp Local puede <strong>revocarse en cualquier momento</strong> desde la <a href="https://myaccount.google.com/permissions" rel="noopener">página de configuración de seguridad de Google</a>. Tras la revocación, el token deja de funcionar y la herramienta no puede obtener más datos.</li>
+  </ul>
+
+  <h2>7. Este sitio web</h2>
+  <ul>
+    <li>Este sitio <strong>no usa cookies</strong>, no incluye herramientas de analítica o publicidad y no tiene formularios.</li>
+    <li>Lo aloja <strong>GitHub Pages</strong>, que puede registrar datos técnicos de las visitas, como la dirección IP, conforme a la <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">declaración de privacidad de GitHub</a>.</li>
+    <li>La tipografía se carga desde <strong>Google Fonts</strong>, que recibe la dirección IP del navegador conforme a la <a href="https://policies.google.com/privacy" rel="noopener">Política de privacidad de Google</a>.</li>
+    <li>Los enlaces a YouTube llevan a un servicio de Google, que tiene sus propias políticas.</li>
+  </ul>
+
+  <h2>8. Cambios y contacto</h2>
+  <p>Cualquier cambio en esta política se publicará en esta página, con su nueva fecha de vigencia. Para dudas o solicitudes sobre privacidad puede escribirnos desde el <a href="https://www.youtube.com/@arqexp" rel="noopener">canal de YouTube de ARQExp</a>.</p>
+</article>
+</main>
+
+<footer class="pie">
+  <svg class="logo" viewBox="0 0 372 104" role="img" aria-label="ARQExp"><defs><clipPath id="ls2"><rect width="372" height="47"/></clipPath><clipPath id="li2"><rect y="47" width="372" height="60"/></clipPath></defs><g font-family="Jost, sans-serif" font-weight="600" font-size="100"><text x="2" y="80" textLength="364" lengthAdjust="spacingAndGlyphs" fill="#F4F1EA" clip-path="url(#ls2)">ARQExp</text><text x="2" y="80" textLength="364" lengthAdjust="spacingAndGlyphs" fill="none" stroke="#F4F1EA" stroke-width="2.2" clip-path="url(#li2)">ARQExp</text></g><rect x="0" y="43" width="372" height="7" fill="#A597C9"/></svg>
+  <p>© 2026 ARQExp · Divulgación arquitectónica en español</p>
+  <nav><a href="https://www.youtube.com/@arqexp" rel="noopener">YouTube</a><a href="./">Inicio</a></nav>
+</footer>
+</body>
+</html>
