@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARQExp · Divulgación arquitectónica</title>
+<meta name="description" content="ARQExp cuenta en español las historias de arquitectura, ingeniería y construcción que no se ven a simple vista. Incluye información sobre la herramienta ARQExp Local.">
+<meta property="og:title" content="ARQExp · Divulgación arquitectónica">
+<meta property="og:description" content="Historias de arquitectura, ingeniería y construcción que no se ven a simple vista.">
+<meta name="theme-color" content="#0E0F11">
+<link rel="icon" type="image/svg+xml" href="icono.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="barra">
+  <a class="marca" href="./" aria-label="ARQExp, inicio"><svg class="logo" viewBox="0 0 372 104" role="img" aria-label="ARQExp"><defs><clipPath id="ls1"><rect width="372" height="47"/></clipPath><clipPath id="li1"><rect y="47" width="372" height="60"/></clipPath></defs><g font-family="Jost, sans-serif" font-weight="600" font-size="100"><text x="2" y="80" textLength="364" lengthAdjust="spacingAndGlyphs" fill="#F4F1EA" clip-path="url(#ls1)">ARQExp</text><text x="2" y="80" textLength="364" lengthAdjust="spacingAndGlyphs" fill="none" stroke="#F4F1EA" stroke-width="2.2" clip-path="url(#li1)">ARQExp</text></g><rect x="0" y="43" width="372" height="7" fill="#A597C9"/></svg></a>
+  <nav>
+    <a href="#arqexp">La marca</a>
+    <a href="#arqexp-local">ARQExp Local</a>
+    <a href="privacidad.html">Privacidad</a>
+  </nav>
+</header>
+
+<main>
+  <section class="portada">
+    <div class="corte" aria-hidden="true"></div>
+    <p class="rotulo">Divulgación arquitectónica en español</p>
+    <h1>Lo que un edificio<br><span>no te cuenta</span> a simple vista.</h1>
+    <p class="entrada">Torres que se inclinan sin caer, ciudades que se elevan sin demoler un solo muro, cúpulas que llevan siglos en pie. ARQExp investiga la historia, la ingeniería y la construcción detrás de la arquitectura y la cuenta en videos breves y rigurosos.</p>
+    <div class="acciones">
+      <a class="boton" href="https://www.youtube.com/@arqexp" rel="noopener">Ver ARQExp en YouTube</a>
+      <a class="enlace" href="#arqexp">Conocer la marca →</a>
+    </div>
+  </section>
+
+  <section id="arqexp" class="bloque revelar">
+    <p class="rotulo">La marca</p>
+    <h2>Ver más allá de lo evidente</h2>
+    <p class="texto">ARQExp es un proyecto de divulgación para cualquier persona curiosa: no hace falta saber de arquitectura para disfrutarlo, y quien sí sabe encuentra datos verificados y una mirada técnica. Cada video parte de una pregunta concreta y la responde con fuentes, imágenes reales con licencia y gráficos propios.</p>
+    <div class="tarjetas">
+      <article class="tarjeta"><span>01</span><h3>Misterios estructurales</h3><p>Por qué algo que debería caer sigue en pie, y qué hicieron los ingenieros para lograrlo.</p></article>
+      <article class="tarjeta"><span>02</span><h3>Historia construida</h3><p>Monumentos, ciudades y obras que cambiaron la forma de construir.</p></article>
+      <article class="tarjeta"><span>03</span><h3>Ingeniería invisible</h3><p>Cimientos, materiales y soluciones que no se ven, pero lo sostienen todo.</p></article>
+      <article class="tarjeta"><span>04</span><h3>México construido</h3><p>La arquitectura y la ingeniería de México, de las pirámides a los rascacielos.</p></article>
+    </div>
+  </section>
+
+  <section class="bloque revelar">
+    <p class="rotulo">Cómo trabajamos</p>
+    <h2>Rigor antes que espectáculo</h2>
+    <ol class="metodo">
+      <li><b>Expediente.</b> Cada tema se investiga con fuentes verificables antes de escribir una sola línea del guion.</li>
+      <li><b>Derechos.</b> Fotografías, videos y archivo se usan solo con licencia comercial verificada, recurso por recurso.</li>
+      <li><b>Valor original.</b> Guion, gráficos y animaciones son de producción propia; las reconstrucciones se identifican como tales.</li>
+    </ol>
+  </section>
+
+  <section id="arqexp-local" class="bloque revelar app">
+    <p class="rotulo">Herramienta</p>
+    <h2>ARQExp Local</h2>
+    <p class="texto">ARQExp Local es una herramienta de escritorio de uso interno del equipo de ARQExp. Se conecta con la cuenta de YouTube del propio canal ARQExp para obtener sus estadísticas de rendimiento y generar informes que nos ayudan a decidir qué temas producir y cómo mejorar cada video.</p>
+    <div class="columnas">
+      <div>
+        <h3>Qué hace</h3>
+        <ul>
+          <li>Lee los datos del canal ARQExp y de sus videos (títulos, fechas, vistas, me gusta).</li>
+          <li>Consulta informes agregados de YouTube Analytics: tiempo de visualización, retención, fuentes de tráfico y geografía de la audiencia.</li>
+          <li>Descarga los informes de alcance (impresiones y porcentaje de clics) de la API de informes de YouTube.</li>
+          <li>Genera un panel y reportes semanales en la propia computadora.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Cómo protege los datos</h3>
+        <ul>
+          <li><b>Solo lectura:</b> usa los permisos <code>youtube.readonly</code> y <code>yt-analytics.readonly</code>. No puede publicar, editar ni eliminar nada.</li>
+          <li><b>Local:</b> los informes y las credenciales se guardan en la computadora de ARQExp, sin servidores ni bases de datos en la nube.</li>
+          <li><b>Sin venta ni publicidad:</b> los datos no se venden, no se comparten con anunciantes y no se usan para publicidad.</li>
+          <li><b>Revocable:</b> el acceso se puede retirar en cualquier momento desde la <a href="https://myaccount.google.com/permissions" rel="noopener">configuración de seguridad de Google</a>.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="nota">ARQExp Local utiliza los Servicios de API de YouTube. Al usarla se aplican las <a href="https://www.youtube.com/t/terms" rel="noopener">Condiciones de servicio de YouTube</a> y la <a href="https://policies.google.com/privacy" rel="noopener">Política de privacidad de Google</a>. Detalles completos en nuestra <a href="privacidad.html">política de privacidad</a>.</p>
+  </section>
+</main>
+
+<footer class="pie">
+  <svg class="logo" viewBox="0 0 372 104" role="img" aria-label="ARQExp"><defs><clipPath id="ls2"><rect width="372" height="47"/></clipPath><clipPath id="li2"><rect y="47" width="372" height="60"/></clipPath></defs><g font-family="Jost, sans-serif" font-weight="600" font-size="100"><text x="2" y="80" textLength="364" lengthAdjust="spacingAndGlyphs" fill="#F4F1EA" clip-path="url(#ls2)">ARQExp</text><text x="2" y="80" textLength="364" lengthAdjust="spacingAndGlyphs" fill="none" stroke="#F4F1EA" stroke-width="2.2" clip-path="url(#li2)">ARQExp</text></g><rect x="0" y="43" width="372" height="7" fill="#A597C9"/></svg>
+  <p>© 2026 ARQExp · Divulgación arquitectónica en español</p>
+  <nav><a href="https://www.youtube.com/@arqexp" rel="noopener">YouTube</a><a href="privacidad.html">Política de privacidad</a></nav>
+</footer>
+
+<script>
+  // Revela los bloques al entrar en pantalla (respeta "reducir movimiento").
+  const reducir = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const bloques = document.querySelectorAll('.revelar');
+  if (reducir || !('IntersectionObserver' in window)) {
+    bloques.forEach(b => b.classList.add('visible'));
+  } else {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+    }), { threshold: 0.15 });
+    bloques.forEach(b => io.observe(b));
+  }
+</script>
+</body>
+</html>
